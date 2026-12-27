@@ -27,14 +27,47 @@ A free memorial statue for your RedM server: a vintage film camera, a director's
 ## 📦 Installation
 
 1. Download the latest version and extract it.
-2. Move the folder into your server's `resources` directory.
+2. Move the `leco_westernTribute` folder into your server's `resources` directory.
 3. Add this line to your `server.cfg`:
 
    ```cfg
-   ensure RESOURCE_NAME
+   ensure leco_westernTribute
    ```
 
 4. Restart your server.
+
+## 🎥 Spawning the prop
+
+| | |
+| --- | --- |
+| **Prop name** | `western_tribute` |
+| **Size** | approx. 2.3 m wide, 1.5 m deep, 4 m high |
+
+Use the prop name in your spooner or mapping tool, or spawn it from your own client script.
+
+### Test commands
+
+| Command | What it does |
+| --- | --- |
+| `/denkmaltest` | Places the statue 4 m in front of you |
+| `/denkmalweg` | Removes it again |
+
+The test statue is only visible to you and is not saved. The chat messages are in German.
+
+## 📁 Files
+
+```text
+leco_westernTribute/
+├── fxmanifest.lua
+├── client.lua
+├── README.md
+└── stream/
+    ├── western_tribute.ydr
+    ├── western_tribute.ytd
+    └── western_tribute.ytyp
+```
+
+Do not rename the files in `stream`, otherwise the prop will no longer load.
 
 ---
 
