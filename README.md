@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1672" height="941" alt="WesternTribute" src="https://github.com/user-attachments/assets/9a6717a0-671a-42b8-acf1-8619068bbc03" />
+<img width="1672" height="941" alt="WesternTribute" src="https://raw.githubusercontent.com/lecoscripts79-ops/leco-scripts/main/docs/images/western-tribute.jpg" />
 
 # 🎬 Western Tribute
 
@@ -74,9 +74,9 @@ Do not rename the files in `stream`, otherwise the prop will no longer load.
 
 ## 📄 Copyright
 
-**© 2026 LECO Studios. All rights reserved.**
+**© 2026 LECO. All rights reserved.**
 
-All rights to this prop and its files belong to LECO Studios. You may use it for free on your RedM server. Reselling, re-uploading or publishing it as your own work is not allowed without our written permission.
+All rights to this prop and its files belong to LECO. You may use it for free on your RedM server. Reselling, re-uploading or publishing it as your own work is not allowed without our written permission.
 
 ---
 
@@ -84,7 +84,7 @@ All rights to this prop and its files belong to LECO Studios. You may use it for
 
 **Bring the legend to your world!**
 
-Made with 🧡 by **LECO Studios** · Quality Scripts & Maps for RedM
+Made with 🧡 by **LECO** · Quality Scripts & Maps for RedM
 
 <sub>Unofficial fan tribute. Not affiliated with or endorsed by Clint Eastwood.</sub>
 
