@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="WesternTribute.png" alt="Western Tribute – LECO Scripts" width="100%">
+<img width="1672" height="941" alt="WesternTribute" src="https://github.com/user-attachments/assets/42b0a4b1-ca40-435f-a1a2-88cfde2703c8" />
 
 # 🎬 Western Tribute
 
@@ -22,8 +22,7 @@ A free memorial statue for your RedM server: a vintage film camera, a director's
 - 📍 **Freely placeable** anywhere on your map
 - 🤠 **Made for RedM**
 
-<img src="banner.png" alt="Western Tribute – LECO Scripts" width="100%">
-
+<img width="1729" height="910" alt="banner" src="https://github.com/user-attachments/assets/4d04e8ee-1e9c-4a90-96fd-ace1d4e9b9c5" />
 
 ## 📦 Installation
 
