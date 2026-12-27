@@ -74,9 +74,9 @@ Do not rename the files in `stream`, otherwise the prop will no longer load.
 
 ## 📄 Copyright
 
-**© 2026 LECO Scripts. All rights reserved.**
+**© 2026 LECO Studios. All rights reserved.**
 
-All rights to this prop and its files belong to LECO Scripts. You may use it for free on your RedM server. Reselling, re-uploading or publishing it as your own work is not allowed without our written permission.
+All rights to this prop and its files belong to LECO Studios. You may use it for free on your RedM server. Reselling, re-uploading or publishing it as your own work is not allowed without our written permission.
 
 ---
 
@@ -84,7 +84,7 @@ All rights to this prop and its files belong to LECO Scripts. You may use it for
 
 **Bring the legend to your world!**
 
-Made with 🧡 by **LECO Scripts** · Quality Scripts for RedM
+Made with 🧡 by **LECO Studios** · Quality Scripts & Maps for RedM
 
 <sub>Unofficial fan tribute. Not affiliated with or endorsed by Clint Eastwood.</sub>
 
