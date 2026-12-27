@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1672" height="941" alt="WesternTribute" src="https://github.com/user-attachments/assets/42b0a4b1-ca40-435f-a1a2-88cfde2703c8" />
+<img width="1672" height="941" alt="WesternTribute" src="https://github.com/user-attachments/assets/9a6717a0-671a-42b8-acf1-8619068bbc03" />
 
 # 🎬 Western Tribute
 
