@@ -43,23 +43,26 @@ A free memorial statue for your RedM server: a vintage film camera, a director's
 | **Prop name** | `western_tribute` |
 | **Size** | approx. 2.3 m wide, 1.5 m deep, 4 m high |
 
-Use the prop name in your spooner or mapping tool, or spawn it from your own client script.
+### Using a spooner
 
-### Test commands
+1. Make sure the resource is started, then join your server.
+2. Open your spooner and go to **Objects**.
+3. Type in this name exactly as shown:
 
-| Command | What it does |
-| --- | --- |
-| `/denkmaltest` | Places the statue 4 m in front of you |
-| `/denkmalweg` | Removes it again |
+   ```text
+   western_tribute
+   ```
 
-The test statue is only visible to you and is not saved. The chat messages are in German.
+4. Spawn the prop, then move and rotate it to where you want it.
+5. Save your placement in the spooner if you want to keep it.
+
+You need a spooner resource on your server and permission to use it. It is not included in this download.
 
 ## 📁 Files
 
 ```text
 leco_westernTribute/
 ├── fxmanifest.lua
-├── client.lua
 ├── README.md
 └── stream/
     ├── western_tribute.ydr
@@ -68,6 +71,12 @@ leco_westernTribute/
 ```
 
 Do not rename the files in `stream`, otherwise the prop will no longer load.
+
+## 📄 Copyright
+
+**© 2026 LECO Scripts. All rights reserved.**
+
+All rights to this prop and its files belong to LECO Scripts. You may use it for free on your RedM server. Reselling, re-uploading or publishing it as your own work is not allowed without our written permission.
 
 ---
 

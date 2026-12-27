@@ -4,5 +4,3 @@ rdr3_warning 'I acknowledge that this is a prerelease build of RedM, and I am aw
 
 files { 'stream/western_tribute.ytyp' }
 data_file 'DLC_ITYP_REQUEST' 'stream/western_tribute.ytyp'
-
-client_script 'client.lua'
