@@ -2,6 +2,8 @@
 
 <img width="1672" height="941" alt="WesternTribute" src="https://raw.githubusercontent.com/lecoscripts79-ops/leco-scripts/main/docs/images/western-tribute.jpg" />
 
+<sub>🤖 Promo image created with AI. The prop may look different in-game.</sub>
+
 # 🎬 Western Tribute
 
 **A tribute to Clint Eastwood: actor, director, legend of the West.**
@@ -23,6 +25,8 @@ A free memorial statue for your RedM server: a vintage film camera, a director's
 - 🤠 **Made for RedM**
 
 <img width="1729" height="910" alt="banner" src="https://github.com/user-attachments/assets/4d04e8ee-1e9c-4a90-96fd-ace1d4e9b9c5" />
+
+<sub>🤖 Promo image created with AI. The prop may look different in-game.</sub>
 
 ## 📦 Installation
 
