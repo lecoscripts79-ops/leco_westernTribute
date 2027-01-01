@@ -78,7 +78,7 @@ Do not rename the files in `stream`, otherwise the prop will no longer load.
 
 ## 📄 Copyright
 
-**© 2026 LECO. All rights reserved.**
+**© 2027 LECO. All rights reserved.**
 
 All rights to this prop and its files belong to LECO. You may use it for free on your RedM server. Reselling, re-uploading or publishing it as your own work is not allowed without our written permission.
 
